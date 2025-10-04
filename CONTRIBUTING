@@ -1,0 +1,91 @@
+# Contributing to Code Battle Royale
+
+> **Battle together, code together.**
+
+First off - thank you for considering contributing! This is a solo passion project, but all help is welcome.
+
+## 🎯 How Can I Help?
+
+Since this is currently a one-person show, here are the most valuable ways to contribute:
+
+### 🐛 Bug Reports
+Found something broken? Open an issue with:
+- What you expected to happen
+- What actually happened  
+- Steps to reproduce
+- Your environment (OS, Node version, etc.)
+
+### 💡 Feature Ideas
+Have a cool battle mechanic idea? Share it!
+- Describe the feature
+- Explain why it would make battles better
+- Keep it simple and focused
+
+### 🔧 Code Contributions
+Want to dive into the code? Awesome!
+
+## 🚀 Development Setup
+
+Getting started is designed to be painless:
+
+```bash
+# 1. Fork & clone
+git clone https://github.com/Mohammad-Ali-Rauf/code-battle-royale.git
+cd code-battle-royale
+
+# 2. Start everything (it just works)
+./scripts/start-dev.sh
+
+# 3. You're ready to code! 🎉
+```
+
+The setup script automatically handles:
+- Docker environment
+- Port conflicts  
+- Service dependencies
+- Health checks
+
+## 🏗️ Project Structure
+
+```
+clients/          # Frontend applications
+  web/           # Next.js 15 main app
+servers/         # Backend services
+  api/           # REST API
+  code-runner/   # Docker execution engine
+scripts/         # Development automation
+```
+
+## 📝 Making Changes
+
+1. **Check the issues** - See what's being worked on
+2. **Keep it focused** - One feature/fix per pull request
+3. **Test your changes** - Make sure the start script still works
+4. **Update documentation** - If you change how things work
+
+## 🎨 Code Style
+
+- **TypeScript** everywhere - it's our safety net
+- **Clean structure** - follow the existing folder patterns
+- **Simple solutions** - complexity should be justified
+- **Helpful comments** - explain the "why" not the "what"
+
+## 💬 Communication
+
+- **Be patient** - This is a nights-and-weekends project
+- **Be clear** - Describe what you're trying to achieve
+- **Be kind** - We're all here to build something cool
+
+## ❓ Need Help?
+
+- Check existing issues first
+- Describe what you've tried
+- Share any error messages or logs
+
+---
+
+**Remember:** This is about creating a fun, competitive space for developers. If your contribution makes coding more engaging and social, you're on the right track! 
+
+Ready to battle? Let's code! ⚔️
+
+---
